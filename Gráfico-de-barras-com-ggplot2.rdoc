@@ -1,0 +1,17 @@
+=== Tabela de origem dos dados:
+
+https://user-images.githubusercontent.com/27839245/170402202-228fe3c0-9ee4-4fd9-b0c3-39131e03e7cc.png
+
+=== Código
+
+   library(ggplot2)
+   tabela_contagem %>%
+   ggplot(aes(x = RACA, y = Quantidade, fill=RACA)) +
+   geom_bar(stat="identity") +
+   #geom_text(aes(label=Quantidade, fontface = "bold"))+
+   geom_label(aes(label=Quantidade, fontface = "bold"))+
+   theme(legend.position = "NONE")
+
+===Saída:
+https://user-images.githubusercontent.com/27839245/170403344-e792a3d8-fdd3-407d-a3fe-269bfd97d38f.png
+
